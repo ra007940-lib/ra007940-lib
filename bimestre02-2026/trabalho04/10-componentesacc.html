@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accordion - Sanfona</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+  <div class="container">
+    <div class="accordion accordion-flush" id="accordionFaq">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta1" aria-expanded="true" aria-controls="pergunta1">
+            1. Fazem entrega em quais cidades? 
+          </button>
+        </h2>
+        <div id="pergunta1" class="accordion-collapse collapse show" data-bs-parent="accordionFaq">
+          <div class="accordion-body">
+            São Sebastião do Paraíso, itaú de Minas, Monte Santo de Minas, Guaxupé, São Tomás de Aquino, Itamogi, Passos, Santo Antonio da Alegria.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta2" aria-expanded="false" aria-controls="pergunta2">
+            2. Onde fica a sede? 
+          </button>
+        </h2>
+        <div id="pergunta2" class="accordion-collapse collapse" data-bs-parent="accordionFaq">
+          <div class="accordion-body">
+            Sebastião do Paraíso.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta3" aria-expanded="false" aria-controls="pergunta3">
+            3. Cobram frete? 
+          </button>
+        </h2>
+        <div id="pergunta3" class="accordion-collapse collapse" data-bs-parent="accordionFaq">
+          <div class="accordion-body">
+            Dentro da cidade não, fora da cidade cobramos 10 reais cada 5km.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
